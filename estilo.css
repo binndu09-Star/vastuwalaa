@@ -577,3 +577,8 @@ p { margin: 0 0 1em; color: var(--texto-suave); text-wrap: pretty; }
 .painel--ig h2 { margin: 6px 0 8px; }
 .ig-icone { width: 18px; height: 18px; flex: none; }
 @media (max-width: 600px) { .painel--ig .botao { width: 100%; } }
+/* Instagram is a single short card: no full-screen height, and tight spacing to Blog above and FAQs below */
+#blog { padding-bottom: 5vh; }
+#instagram { min-height: auto; padding-block: 0; }
+#contact { padding-top: 9vh; }
+@media (max-width: 860px) { #blog { padding-bottom: 4vh; } #contact { padding-top: 7vh; } }
