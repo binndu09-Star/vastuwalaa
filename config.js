@@ -9,8 +9,8 @@ window.SITE = {
 
   contato: {
     email: "dxv099@gmail.com",
-    // Optional: Web3Forms key (https://web3forms.com). If empty, uses FormSubmit.
-    web3formsChave: "",
+    // Web3Forms access key for dxv099@gmail.com (public by design). If empty, falls back to FormSubmit.
+    web3formsChave: "df9340e1-427d-4f70-9b6a-7f4a512839ec",
     assunto: "New Vastu enquiry from Vastuwalaa.com",
   },
 
